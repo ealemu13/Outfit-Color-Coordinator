@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Picker</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome -->
+    <script src="https://kit.fontawesome.com/cae347f0a7.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <nav>
+        <i class="fa-solid fa-burst"></i>
+        <div class="nav-text">
+            <h1>Outfit Color Coordinator</h1>
+            <p>Create perfectly matched color palettes for your everyday outfits</p>
+        </div> 
+    </nav> 
+
+    <section class="pallete-container">
+        <div class="query">
+            <span>1</span>
+            <div class="pallete-text">
+                <h2>Choose Your Main Color</h2>
+                <p>Pick the primary color in yout outfit (shirt, dress, jacket, ect.)</p>
+            </div>
+        </div>
+
+        <div class="pallete-choices" id="pallete-choices"><!-- Colors will be displayed here --></div>
+    </section>
+
+    <section class="scheme-container">
+        <div class="query">
+            <span>2</span>
+            <div class="scheme-text">
+                <h2>Select Your Style Palette</h2>
+                <p>Choose how you want to coordinate your outfit colors</p>
+            </div>
+        </div>
+
+        <div class="scheme-choices">
+            <button class="scheme" data-scheme="monochrome">
+                <h3>Tonal Dressing</h3>
+                <p>Same color family in different shades</p>
+                <span>Perfect for a sleek, sophisticated look</span>
+            </button>
+
+            <button class="scheme" data-scheme="monochrome-dark">
+                <h3>Dark Tones</h3>
+                <p>Deeper, richer variations</p>
+                <span>Great for evening wear or formal settings</span>
+            </button>
+
+            <button class="scheme" data-scheme="monochrome-light">
+                <h3>Light & Airy</h3>
+                <p>Soft, pastel variations</p>
+                <span>Ideal for spring and summer looks</span>
+            </button>
+
+            <button class="scheme" data-scheme="analogic">
+                <h3>Harmonious</h3>
+                <p>Colors that naturally blend together</p>
+                <span>Easy to match, always looks good together</span>
+            </button>
+
+            <button class="scheme" data-scheme="complement">
+                <h3>Bold Contrast</h3>
+                <p>Opposite colors for pop</p>
+                <span>Make a statment with dramatic pairings</span>
+            </button>
+
+            <button class="scheme" data-scheme="analogic-complement">
+                <h3>Accent Pop</h3>
+                <p>Harmonious with a bold accent</p>
+                <span>Add one standout accessory piece</span>
+            </button>
+
+            <button class="scheme" data-scheme="triad">
+                <h3>Vibrant Mix</h3>
+                <p>Three balanced colors</p>
+                <span>For the fashion-foward and adventurous</span>
+            </button>
+
+            <button class="scheme" data-scheme="quad">
+                <h3>Maximalist</h3>
+                <p>Four complementary colors</p>
+                <span>Perfect for a layered, eclectic outfits</span>
+            </button>
+        </div>
+    </section>
+
+
+    <div class="pallete-container" id="pallete-container">
+        <div class="query">
+            <span>3</span>
+            <div class="outfit-text">
+                <h2>Your Outfit Palette</h2>
+                <p>Mix and match these colors for a perfectly coordinated look</p>
+            </div>
+        </div>
+        <div class="palete-result" id="palete-result"><!-- Generated palette will be displayed here --></div>
+    </div>
+    <script src="index.js" type="module"></script>
+</body>
+</html>
